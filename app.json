@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "nadhif",
+    "name": "الجزائر البيضاء",
     "slug": "nadhif",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -19,7 +19,29 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-image",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Algeria White uses your location to set your pickup address and show dirty spots near you."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Algeria White uses your photos to show a messy place or your cleanup.",
+          "cameraPermission": "Algeria White uses the camera to show a messy place or your cleanup.",
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "scheme": "nadhif"
   }
 }
